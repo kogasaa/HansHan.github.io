@@ -22,12 +22,17 @@
     <section id="education">
       <h2>Education</h2>
       <p><strong>University of Illinois Urbana-Champaign </strong> – Master of Computer Science (2026–2027)</p>
-      <p><strong>University of Utah</strong> – B.S. in Computer Science, Minor in Game Design (2022–2026)</p>
-      <p>GPA: 3.69 / 4.00 | Dean’s List 2022–2026</p>
+      <p><strong>University of Utah</strong> – B.S. in Computer Science, Minor in Game Design (2022–2026)
+      <br>GPA: 3.69 / 4.00 | Dean’s List 2022–2026</p>
     </section>
 
     <section id="experience">
       <h2>Work Experience</h2>
+      <h3>UI Engineer for <a href="https://store.steampowered.com/app/4393300/Culinary_Mayhem/" target="_blank">Culinary Mayhem</a> - GG Interactive (August 2025 – May 2026, Salt Lake City)</h3>
+        <ul>
+          <li>Designed and implemented the opening cinematic, including title sequence and Camera Animation, from a static scene provided by the art team, using Timeline, saving an opening that had been at risk of being cut.</li>
+          <li>Designed and implemented the in-game HUD (health bar, countdown timer, crosshair) with UMG widgets bound to real-time gameplay data, giving players clear and immediate feedback.</li>
+        </ul>
       <h3>VR Research Assistant – University of Utah  (Jan 2026 – May 2026, Salt Lake City)</h3>
       <ul>
         <li>Rebuilt a CMU VR perception experiment in Unity (C#) for Professor Yue Jiang's HCI research, implementing interactive 3D scenes to study how users perceive object size in VR.</li>
@@ -43,6 +48,19 @@
 
     <section id="projects">
       <h2>Projects</h2>
+        <h3>Robust Model Training – PyTorch</h3>
+        <ul>
+          <li>Implemented IBP certified training on MNIST, raising ℓ<sub>∞</sub> PGD robust accuracy (ε = 0.1) from 1.6% to 84.1% with 78.1% formally verified, at a cost of 2.6 percentage points in clean accuracy (97.2% → 94.6%).</li>
+          <li>Trained standard and PGD adversarially trained models on CIFAR-10, raising robust accuracy at ε = 8/255 from 0.2% to 23.9%; found PGD and FGSM nearly equally effective on the robust model, attributed to a smoother loss landscape.</li>
+          <li>🔗 <a href="https://colab.research.google.com/drive/1A9BjdOz4OzB06M3VLIcqKsY0WoAHWgqP?usp=sharing" target="_blank">View on Colab</a></li>
+        </ul>
+
+        <h3>Explaining Image Classifiers with LIME and SmoothGrad – PyTorch, scikit-learn</h3>
+        <ul>
+          <li>Implemented LIME and SmoothGrad from scratch to explain a pretrained ResNet-18 on ImageNet images, using SLIC superpixels and kernel-weighted ridge regression over 1,000 perturbed samples.</li>
+          <li>Measured agreement between the two methods with Kendall τ and Spearman ρ on 5 images (ρ from −0.28 to 0.56), with the highest agreement on the two correctly classified images; observed run-to-run instability in the explanations (τ = 0.48 vs 0.39 on the same image).</li>
+          <li>🔗 <a href="https://colab.research.google.com/drive/1U0YcErSKH7ejjY3i3ip5pwCvWXyX5loc?usp=sharing" target="_blank">View on Colab</a></li>
+        </ul>
 
         <h3><a href="https://github.com/kogasaa" target="_blank"><strong>Real-Time Rendering with Many Lights</strong></a> – C++, OpenGL, Claude Code</h3>
         <ul>
@@ -50,19 +68,19 @@
           <li>Clustering distant lights into one light for each cluster in a Hierarchy grid, each represented by a single light, while Computing nearby lights individually. </li>
           <li>Rendered 10000 lights at 40 fps on a low buget laptop; represented in the last lecture.</li>
         </ul>
+
+        <h3><strong>Environment Mapping Implementation</strong> – C++, OpenGL, HLSL</h3>
+        <ul>
+          <li>Supports role-based interaction (students and instructors), with user authentication and multi-role management.</li>
+          <li>Implements two-phase locking protocol to ensure consistency and prevent transaction conflicts.</li>
+          <li>Designed an automatic grade calculation system based on a weighted scoring algorithm for fairness and accuracy.</li>
+        </ul>
       
         <h3><strong>Course Management System</strong> – C#, .NET and MongoDB</h3>
         <ul>
           <li>Supports role-based interaction (students and instructors), with user authentication and multi-role management.</li>
           <li>Implements two-phase locking protocol to ensure consistency and prevent transaction conflicts.</li>
           <li>Designed an automatic grade calculation system based on a weighted scoring algorithm for fairness and accuracy.</li>
-        </ul>
-        
-        <h3><strong>Multiplayer Snake Game</strong> – C#, .NET</h3>
-        <ul>
-          <li>Developed TCP server-client interaction with multi-threading and locking to ensure smooth real-time sync.</li>
-          <li>Front-end features include a dynamic connection interface and a real-time game map renderer.</li>
-          <li>Applied JSON for efficient data exchange and MVC pattern for scalable structure.</li>
         </ul>
       
         <h3><a href="https://www.youtube.com/watch?v=_AvZ8J07Tjc" target="_blank"><strong>Chinese Character Teaching App</strong></a> – C++, QT</h3>
@@ -74,14 +92,6 @@
           <li>🔗 <a href="https://github.com/University-of-Utah-CS3505/a9-edu-app-f24" target="_blank">View on GitHub</a></li>
         </ul>
       
-        <h3><strong>Spreadsheet Software</strong> – MAUI, C#</h3>
-        <ul>
-          <li>Implemented formula parsing and cell-to-cell computation with minimal delay and memory usage.</li>
-          <li>Achieved ~33% improvement in runtime efficiency compared to peer implementations.</li>
-          <li>Includes chart rendering and responsive UI layout for better data visualization.</li>
-          <li>🔗 <a href="https://github.com/kogasaa/Spreadsheet_2024" target="_blank">View on GitHub</a></li>
-        </ul>
-      
         <h3><strong>Find Yourself (horror puzzle game)</strong> – Unreal Engine and C++.</h3>
         <ul>
           <li>Created a dynamic day-night weather system via Blueprints and C++, amplifying atmospheric tension.</li>
@@ -89,15 +99,30 @@
           <li>Implemented a reactive HUD showing the player’s mental state based on in-game events.</li>
           <li>🔗 <a href="https://github.com/kogasaa/FindYourself" target="_blank">View on GitHub</a></li>
         </ul>
+
+        <h3><strong>Spreadsheet Software</strong> – MAUI, C#</h3>
+        <ul>
+          <li>Implemented formula parsing and cell-to-cell computation with minimal delay and memory usage.</li>
+          <li>Achieved ~33% improvement in runtime efficiency compared to peer implementations.</li>
+          <li>Includes chart rendering and responsive UI layout for better data visualization.</li>
+          <li>🔗 <a href="https://github.com/kogasaa/Spreadsheet_2024" target="_blank">View on GitHub</a></li>
+        </ul>
+        
+        <h3><strong>Multiplayer Snake Game</strong> – C#, .NET</h3>
+        <ul>
+          <li>Developed TCP server-client interaction with multi-threading and locking to ensure smooth real-time sync.</li>
+          <li>Front-end features include a dynamic connection interface and a real-time game map renderer.</li>
+          <li>Applied JSON for efficient data exchange and MVC pattern for scalable structure.</li>
+        </ul>
     </section>
 
     <section id="skills">
       <h2>Tech Stack</h2>
-      <p>Languages: Java, Python, C, C#, C++</p>
-      <p>Databases: MySQL, MongoDB</p>
-      <p>Web: .NET, HTML5, CSS3</p>
-      <p>Tools & Platforms: Unity, Unreal Engine, Docker, GitHub</p>
-      <p>Graphics: OpenGL, HLSL, WebGL</p>
+      <p>Languages: Java, Python, C, C#, C++
+      <br>Databases: MySQL, MongoDB
+      <br>Web: .NET, HTML5, CSS3
+      <br>Tools & Platforms: Unity, Unreal Engine, Docker, GitHub, PyTorch, TensorFlow
+      <br>Graphics: OpenGL, HLSL, WebGL</p>
     </section>
 
     <section id="contact">
